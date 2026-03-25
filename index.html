@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metal Mining</title>
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: #e5e7eb;
+}
+
+/* HEADER */
+header {
+    text-align:center;
+    padding:60px 20px;
+    background: linear-gradient(90deg, #1e293b, #334155);
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #facc15;
+}
+
+/* SECTION */
+section {
+    padding:60px 10%;
+}
+
+h2 {
+    color:#facc15;
+    margin-bottom:20px;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:30px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* GRID */
+.grid {
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+/* IMAGE */
+img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 15px;
+    transition: 0.4s;
+}
+
+img:hover {
+    transform: scale(1.03);
+}
+
+/* CODE */
+.code {
+    background:#020617;
+    padding:15px;
+    border-radius:10px;
+    font-family: monospace;
+    overflow-x:auto;
+}
+
+/* VIDEO */
+.video-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+video {
+    width: 100%;
+    max-width: 500px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* ANIMATION */
+.hidden {
+    opacity:0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+.show {
+    opacity:1;
+    transform: translateY(0);
+}
+
+/* FOOTER */
+footer {
+    text-align:center;
+    padding:20px;
+    background:#1e293b;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Metal Mining</h1>
+<p>Advanced Study of Extraction, Impact & Future Technologies</p>
+</header>
+
+<!-- HISTORY -->
+<section class="hidden">
+<h2>📜 History & Concept</h2>
+<div class="card">
+<p>
+Metal mining dates back to ancient civilizations where copper and gold were extracted manually.
+The Bronze Age revolutionized tool-making. Today, mining combines engineering, geology, and automation.
+</p>
+</div>
+</section>
+
+<!-- SIGNIFICANCE -->
+<section class="hidden">
+<h2>🎯 Significance</h2>
+<div class="grid">
+<div class="card">Infrastructure & Construction</div>
+<div class="card">Technology & Electronics</div>
+<div class="card">Energy & Renewable Systems</div>
+<div class="card">Economic Growth</div>
+</div>
+</section>
+
+<!-- KEY AREAS -->
+<section class="hidden">
+<h2>🔍 Key Areas</h2>
+<div class="card">
+<ul>
+<li>Exploration</li>
+<li>Extraction</li>
+<li>Processing</li>
+<li>Environmental Management</li>
+</ul>
+
+<!-- Image 2 -->
+<img src="https://media.istockphoto.com/id/2185736892/photo/open-pit-iron-mine.jpg?s=612x612&w=0&k=20&c=UHGdrTKFVvM1YRIyTXlPPgxQ52RnOpUxt20gdU4JA2c=">
+</div>
+</section>
+
+<!-- PROCESS -->
+<section class="hidden">
+<h2>⚙️ Mining Process</h2>
+<div class="card">
+<ol>
+<li>Survey</li>
+<li>Drilling</li>
+<li>Blasting</li>
+<li>Transport</li>
+<li>Refining</li>
+</ol>
+
+<!-- Image 1 -->
+<img src="https://www.shutterstock.com/image-photo/big-yellow-mining-truck-work-260nw-2590137079.jpg">
+</div>
+</section>
+
+<!-- PROCESSING -->
+<section class="hidden">
+<h2>🏭 Processing</h2>
+<div class="card">
+<p>
+After extraction, ores are processed in plants where crushing, grinding, and chemical treatments are used
+to extract pure metals.
+</p>
+
+<!-- Image 3 -->
+<img src="https://media.istockphoto.com/id/1070302804/photo/mining.jpg?s=612x612&w=0&k=20&c=p5HlP37aBh83z7Px7gRVoE-g9qMPge3kGqQIBZtOwtI=">
+</div>
+</section>
+
+<!-- MATH -->
+<section class="hidden">
+<h2>📊 Mathematical Model</h2>
+<div class="card">
+<p>Grade = (Metal / Ore) × 100</p>
+<p>Example: (8 / 200) × 100 = 4%</p>
+</div>
+</section>
+
+<!-- CODE -->
+<section class="hidden">
+<h2>💻 Code Example</h2>
+<div class="card code">
+<pre>
+ore = 200
+metal = 8
+grade = (metal / ore) * 100
+print("Grade:", grade)
+</pre>
+</div>
+</section>
+
+<!-- IMPACT -->
+<section class="hidden">
+<h2>📈 Impact</h2>
+<div class="grid">
+<div class="card">Economic Growth</div>
+<div class="card">Industrial Development</div>
+<div class="card">Environmental Damage</div>
+<div class="card">Pollution</div>
+</div>
+</section>
+
+<!-- ADVANTAGES -->
+<section class="hidden">
+<h2>⚖️ Advantages & Limitations</h2>
+<div class="card">
+<b>Advantages:</b>
+<ul>
+<li>Supports modern industries</li>
+<li>Creates jobs</li>
+</ul>
+
+<b>Limitations:</b>
+<ul>
+<li>Environmental harm</li>
+<li>Resource depletion</li>
+</ul>
+</div>
+</section>
+
+<!-- FUTURE -->
+<section class="hidden">
+<h2>🚀 Future</h2>
+<div class="card">
+<ul>
+<li>AI & Automation</li>
+<li>Green Mining</li>
+<li>Recycling Metals</li>
+</ul>
+</div>
+</section>
+
+<!-- VIDEO -->
+<section class="hidden">
+<h2>🎥 Video</h2>
+<div class="card">
+<div class="video-wrapper">
+<video controls muted preload="metadata">
+<source src="video.mp4" type="video/mp4">
+</video>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Metal Mining Project</p>
+</footer>
+
+<script>
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add("show");
+        }
+    });
+});
+
+document.querySelectorAll(".hidden").forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
